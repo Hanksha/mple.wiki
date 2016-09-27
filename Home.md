@@ -16,7 +16,7 @@ You can delete a level by clicking the red trash button.
 
 To edit a level, select it in the list and add click the blue button, enter a room name and select the version. This will create an edition room, other user can join you in the room. Only one room can be create for a particular level.
 
-To download a level, select a level from the list and click on the yellow download button. You can also download a particular version by selecting a commit in the commit list.
+To download a level, select a level from the list and click on the yellow download button. You can also download a particular version by selecting a commit in the commit list. You can also import an existing level file by clicking the import button and selecting a JSON MPLE format file.
 
 # Tileset
 To manage your tilesets go to **Tilesets**, from there you can add, view and delete your tilesets.
